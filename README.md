@@ -7,4 +7,7 @@
   </a>
 </p>
 
-<p align="center"><sub>Rendered with <a href="https://github.com/avikola/ascii-emoji">ascii-emoji</a> · Adapted from <a href="https://github.com/jdecked/twemoji">Twemoji</a> by Twitter and contributors (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</sub></p>
+<p align="center">
+  My five most-used emojis, in heavy rotation.<br>
+  <sub>Rendered with <a href="https://github.com/avikola/ascii-emoji#credits" title="Project and artwork credits">ascii-emoji</a> by me.</sub>
+</p>
