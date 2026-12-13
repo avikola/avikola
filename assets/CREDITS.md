@@ -1,0 +1,1 @@
+The two animations adapt [Twemoji v17.0.3](https://github.com/jdecked/twemoji/tree/v17.0.3/assets/svg) by Twitter and contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I converted the artwork into rotating monochrome ASCII using [ascii-emoji](https://github.com/avikola/ascii-emoji).
