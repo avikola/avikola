@@ -7,7 +7,4 @@
   </a>
 </p>
 
-<p align="center">
-  My five most-used emojis, in heavy rotation.<br>
-  <sub>Rendered with <a href="https://github.com/avikola/ascii-emoji#credits" title="Project and artwork credits">ascii-emoji</a> by me.</sub>
-</p>
+<p align="center"><a href="https://github.com/avikola/ascii-emoji#credits" title="Project and artwork credits">My five most-used emojis</a></p>
