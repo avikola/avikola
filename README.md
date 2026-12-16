@@ -5,6 +5,6 @@
 </p>
 
 <p align="center">
-  My most-used emojis.<br>
-  <sub>Rendered with <a href="https://github.com/avikola/ascii-emoji">ascii-emoji</a> by me.</sub>
+  my-top-ten-emojis<br>
+  <sub><a href="https://github.com/avikola/ascii-emoji">ascii-emoji</a></sub>
 </p>
